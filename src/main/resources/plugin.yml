@@ -1,0 +1,35 @@
+name: SurvivalPlus
+version: '1.0.0'
+main: io.github.roxyRg.survivalplus.SurvivalPlus
+api-version: '1.20'
+description: Enhances the survival experience with kits, stats, and quality-of-life commands.
+author: RoxyRg
+website: https://github.com/RoxyRg
+
+commands:
+  kit:
+    description: Claim a kit
+    usage: /kit <name>
+    permission: survivalplus.kit
+  heal:
+    description: Heal yourself or another player
+    usage: /heal [player]
+    permission: survivalplus.heal
+  feed:
+    description: Feed yourself or another player
+    usage: /feed [player]
+    permission: survivalplus.feed
+  stats:
+    description: View session stats
+    usage: /stats [player]
+
+permissions:
+  survivalplus.kit:
+    description: Allows using /kit
+    default: true
+  survivalplus.heal:
+    description: Allows using /heal
+    default: op
+  survivalplus.feed:
+    description: Allows using /feed
+    default: op
